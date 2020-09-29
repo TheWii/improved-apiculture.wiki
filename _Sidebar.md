@@ -3,6 +3,7 @@
 - [Home](https://github.com/TheWii/improved-apiculture/wiki/home)
 - [Installation](https://github.com/TheWii/improved-apiculture/wiki/installation)
 - [TODO list](https://github.com/TheWii/improved-apiculture/wiki/todo-list)
+- [Configuration](https://github.com/TheWii/improved-apiculture/wiki/configuration)
 
 ## Blocks
 
