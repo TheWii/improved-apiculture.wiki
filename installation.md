@@ -1,4 +1,3 @@
-## Installation:
  1. Download the [latest version](https://github.com/TheWii/improved-apiculture/releases/latest);
  1. Drop "improved-apiculture-datapack.zip" inside your ".minecraft/saves/\<world\>/datapacks" folder; ([how to open .minecraft folder](https://minecraft.gamepedia.com/.minecraft));
  1. Launch Minecraft;
