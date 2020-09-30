@@ -15,6 +15,7 @@
 ## Items
 
 - [Glass jar](https://github.com/TheWii/improved-apiculture/wiki/glass-jar)
+- [Honeycomb \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/honeycomb)
 
 ## Entities
 
