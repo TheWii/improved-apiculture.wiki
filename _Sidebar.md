@@ -2,15 +2,15 @@
 
 - [Home](https://github.com/TheWii/improved-apiculture/wiki/home)
 - [Installation](https://github.com/TheWii/improved-apiculture/wiki/installation)
-- [TODO list](https://github.com/TheWii/improved-apiculture/wiki/todo-list)
 - [Configuration](https://github.com/TheWii/improved-apiculture/wiki/configuration)
+- [TODO list](https://github.com/TheWii/improved-apiculture/wiki/todo-list)
 
 ## Blocks
 
-- [Bee Nest](https://github.com/TheWii/improved-apiculture/wiki/bee-nest)
+- [Bee Nest \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/bee-nest)
 - [Beehive](https://github.com/TheWii/improved-apiculture/wiki/beehive)
-- [Large Beehive](https://github.com/TheWii/improved-apiculture/wiki/large-beehive)
-- [Candle](https://github.com/TheWii/improved-apiculture/wiki/candle)
+- [Large Beehive \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/large-beehive)
+- [Candle \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/candle)
 
 ## Items
 
@@ -18,4 +18,4 @@
 
 ## Entities
 
-- [Bee](https://github.com/TheWii/improved-apiculture/wiki/bee)
+- [Bee \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/bee)
