@@ -1,6 +1,6 @@
-<img src=https://i.imgur.com/8qZNYsn.png>
+<img src=https://i.imgur.com/8qZNYsn.png><h3>
 
-Beekeeping is a hard task, specially when dealing with multiple bees. Even the best beekeepers make mistakes and accidentally anger all bees, leading to a massive attack of bees. Be prepared for these situations and get to yourself the most stunning Beekeeping Clothes! Bees won't be able to sting you if you are using the full set.
+Beekeeping is a hard task, specially when dealing with multiple bees. Even the best beekeepers make mistakes and accidentaly lead to a massive attack of angry bees. Be prepared for these situations and get to yourself the most stunning Beekeeping Clothes! Bees won't be able to sting you if you are using the full set.
 
 ### Crafting
 
