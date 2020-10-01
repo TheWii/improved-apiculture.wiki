@@ -1,4 +1,4 @@
-![](https://i.imgur.com/lCZxG6m.png)
+![](https://i.imgur.com/sTvV9Jm.png)
 
 Beehives are craftable blocks that house bees. Their behavior is similar to bee nests, except for dropping themselves uppon breaking(preserving both the beehive and the honey inside).
 
