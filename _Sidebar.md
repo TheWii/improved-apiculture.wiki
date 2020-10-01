@@ -16,7 +16,7 @@
 
 - [Glass jar](https://github.com/TheWii/improved-apiculture/wiki/glass-jar)
 - [Honeycomb \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/honeycomb)
-- [Beekeeping Clothes \[WIP\]](jttps://github.com/TheWii/improved-apiculture/wiki/beekeeping-clothes)
+- [Beekeeping Clothes \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/beekeeping-clothes)
 
 ## Entities
 
