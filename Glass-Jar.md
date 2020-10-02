@@ -3,6 +3,10 @@ Glass jars are items added by Improved Apiculture.
 ### Crafting
 
 They can be crafted in a Crafting Table using 5 glass and 1 wooden slab from any wood variant.
+|Ingredients|Crafting Recipe|
+|---|---|
+|5 Glass + 1 Any wooden slab| <img src="https://i.imgur.com/zytzb3T.gif" width="366">|
+
 
 ### Usage
 
