@@ -4,6 +4,6 @@
  1. Drop the updated **"improved-apiculture-datapack.zip"** inside the folder;
  1. Launch Minecraft;
  1. Load the updated Resource Pack ([how to load a resource pack](https://minecraft.gamepedia.com/Tutorials/Loading_a_resource_pack));
- 1. Unload the old Resource Pack and delete it from your **".minecraft/resourcepacks"** folder;
+ 1. Join the world. With cheats on, type **/reload** to complete the updating process;
  1. Join the world.
  1. Have fun with new content!
