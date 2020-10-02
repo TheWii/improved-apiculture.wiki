@@ -2,6 +2,8 @@
 
 - [Home](https://github.com/TheWii/improved-apiculture/wiki/home)
 - [Installation](https://github.com/TheWii/improved-apiculture/wiki/installation)
+- [Installing Updates](https://github.com/TheWii/improved-apiculture/wiki/installing-updates)
+- [Uninstallation](https://github.com/TheWii/improved-apiculture/wiki/uninstallation)
 - [Configuration](https://github.com/TheWii/improved-apiculture/wiki/configuration)
 - [TODO list](https://github.com/TheWii/improved-apiculture/wiki/todo-list)
 
