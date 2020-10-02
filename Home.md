@@ -3,7 +3,9 @@
 Improved Apiculture is a datapack for Minecraft 1.16 or above which aims to add new features to expand the vanilla bees functionalities and utilities. It's inspired by a couple of mods with the same purpose, but as a datapack, being 100% vanilla compatible.<h3>
 
 ### Features:
+- Modified bee mechancis;
 - Wood variant beehives;
+- Large Beehives;
 - Glass jars;
 - Candles;
-- Modified mechanics;
+- Beekeeping armor;
