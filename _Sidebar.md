@@ -12,7 +12,7 @@
 - [Bee Nest \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/bee-nest)
 - [Beehive](https://github.com/TheWii/improved-apiculture/wiki/beehive)
 - [Large Beehive \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/large-beehive)
-- [Candle \[WIP\]](https://github.com/TheWii/improved-apiculture/wiki/candle)
+- [Candle](https://github.com/TheWii/improved-apiculture/wiki/candle)
 
 ## Items
 
