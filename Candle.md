@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/kzXZxIi.png"><h3>
+
 Candles are craftable blocks that emit light like lanterns and torches, currently their only purpose is aesthetics and decoration.
 
 ### Crafting
