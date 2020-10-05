@@ -10,7 +10,7 @@ They can be crafted in a Crafting Table using 5 glass and 1 wooden slab from any
 
 ### Usage
 
-Glass jars have different functionalities by right-clicking and sneaking in some specific blocks and entities. Currently a glass jar can:
+Glass jars have different functionalities by right-clicking and sneaking on specific blocks and entities. Currently a glass jar can:
 
 **Transport bees**
 
